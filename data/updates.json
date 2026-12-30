@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-30",
+    "project": "storm-3-android",
+    "category": "Lançamento",
+    "title": "Volumes 3 e 4 traduzidos e disponíveis",
+    "description": "Irei me dedicar para traduzir constantemente os próximos volumes, pelo menos até o volume 9.\n\nVolume 3 - Links\n\nMediafire: https://www.mediafire.com/file/pulwwnuiwmcmy1m/Mushoku_Tensei_-_Jobless_Reincarnation_Volume_3_%2528PT-BR_v1.0%2529.pdf/file\n\nDrive: https://drive.google.com/file/d/1Hl4kYl2Rff-vHu7cye1WlsfMnCyvdxL_/view\n\nVolume 4 - Links\n\nMediafire: https://www.mediafire.com/file/fdjwmxtikzms6qu/Mushoku+Tensei+-+Jobless+Reincarnation+Volume+4+(PT-BR+v1.1).pdf/file\n\nDrive: https://drive.google.com/file/d/1u031yUhi4Ab6y6z8POW_BvT0_0XcpYDv/view",
+    "translations": {
+      "en": {
+        "category": "Release",
+        "title": "Volumes 3 and 4 translated and available",
+        "description": "I will dedicate myself to constantly translating the upcoming volumes, at least up to volume 9.\n\nVolume 3 - Links\n\nMediafire: https://www.mediafire.com/file/pulwwnuiwmcmy1m/Mushoku_Tensei_-_Jobless_Reincarnation_Volume_3_%2528PT-BR_v1.0%2529.pdf/file\n\nDrive: https://drive.google.com/file/d/1Hl4kYl2Rff-vHu7cye1WlsfMnCyvdxL_/view\n\nVolume 4 - Links\n\nMediafire: https://www.mediafire.com/file/fdjwmxtikzms6qu/Mushoku+Tensei+-+Jobless+Reincarnation+Volume+4+(PT-BR+v1.1).pdf/file\n\nDrive: https://drive.google.com/file/d/1u031yUhi4Ab6y6z8POW_BvT0_0XcpYDv/view"
+      }
+    }
+  },
+  {
     "date": "2026-12-17",
     "project": "ns4android",
     "category": "Progresso",
